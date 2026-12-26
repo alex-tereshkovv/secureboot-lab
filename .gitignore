@@ -1,0 +1,14 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+
+# IDE and editor
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
